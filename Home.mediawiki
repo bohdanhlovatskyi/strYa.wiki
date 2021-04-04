@@ -1,5 +1,5 @@
 Welcome to the strYa wiki!
 
-First weak work:
+==First weak work:==
 * [[Business specification, work organisation|https://github.com/bohdanhlovatskyi/strYa/wiki/Перший-етап-виконання-домашнього-завдання]]
 * [[Data sources|https://github.com/bohdanhlovatskyi/strYa/wiki/Data-Sources]]
