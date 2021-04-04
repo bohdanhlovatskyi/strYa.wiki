@@ -53,8 +53,3 @@ while True: # gets n measurments (can be replaces with while True loop)
 Візуалізація того, що людина зігнулась, взятий із показників гіроскопа.
 
 <img src="https://github.com/bohdanhlovatskyi/strYa/blob/main/wiki/visualisation_example.png" width="500" height="350" />
-
-## api/public datasets
-TODO
-
-## Приклад використання:
