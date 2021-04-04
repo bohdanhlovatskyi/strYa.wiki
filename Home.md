@@ -1,3 +1,3 @@
 Welcome to the strYa wiki!
 
-[[Link Text|WikiPage]]
+[[https://github.com/bohdanhlovatskyi/strYa/wiki/Перший-етап-виконання-домашнього-завдання|WikiPage]]
