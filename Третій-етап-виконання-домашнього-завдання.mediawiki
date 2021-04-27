@@ -1,2 +1,2 @@
 == Діаграма класів та ADT ==
-[[wiki/Class_Diagram.jpg|caption]]
+[[https://github.com/bohdanhlovatskyi/strYa/raw/master/wiki/Class_Diagram.jpg]]
