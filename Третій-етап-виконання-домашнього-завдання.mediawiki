@@ -1,2 +1,2 @@
 == Діаграма класів та ADT ==
-[[File:wiki/Class_Diagram.jpg|caption]]
+[[wiki/Class_Diagram.jpg|caption]]
