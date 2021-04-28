@@ -1,2 +1,3 @@
 == Діаграма класів та ADT ==
 [[https://github.com/bohdanhlovatskyi/strYa/raw/main/wiki/Class_Diagram.jpg]]
+== Приклад структури array ==
