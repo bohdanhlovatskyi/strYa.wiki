@@ -16,7 +16,7 @@ PosturePositionADT являє собою numpy.array, який буде міст
 
 *QuaternionArray, Mahony - класи, які ми візьмемо із бібліотеки AHRS
 
-*SensorGroup сontains three sensors info that will be processed in some class that will represent rotation and relative position.
+*SensorGroup - контейнер, який містить інформацію із трьох датчиків, яка буде пізніше оброблена в класі, який представялє положення об'єета в просторі.
 
 *Orientation
 **orientation_bottom - кватерніон, який описуватиме орієнтацію верхнього датчика в просторі
