@@ -19,7 +19,7 @@ PosturePositionADT являє собою numpy.array, який буде міст
 *SensorGroup
 **list_of_sensor_orientations - список, що міститиме об’єкти класу Orientation
 **time - час, коли були зафіксовані дані датчиків, які тут зберігаються
-**Orientation
+*Orientation
 **orientation_bottom - кватерніон, який описуватиме орієнтацію верхнього датчика в просторі
 **orientation_middle - кватерніон, який описуватиме орієнтацію середнього датчика в просторі
 **orientation_upper - - кватерніон, який описуватиме орієнтацію нижнього датчика в просторі
