@@ -37,9 +37,9 @@ PosturePositionADT являє собою numpy.array, який буде міст
 
 
 == Діаграма класів та ADT ==
-[[https://github.com/bohdanhlovatskyi/strYa/raw/main/wiki/Class_Diagram.jpg]]
-== Приклад роботи з ADT ==
-https://github.com/bohdanhlovatskyi/strYa/tree/main/examples
+[[https://github.com/bohdanhlovatskyi/strYa/raw/main/wiki/class_diagram.jpg]]
 == Приклад структури array ==
 [[https://github.com/bohdanhlovatskyi/strYa/blob/main/wiki/array.png]]
 [[https://github.com/bohdanhlovatskyi/strYa/blob/main/wiki/array_diagram.png]]
+== Приклад роботи з ADT ==
+https://github.com/bohdanhlovatskyi/strYa/tree/main/examples
